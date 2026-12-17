@@ -1,0 +1,21 @@
+timestamp,user,src_ip,event_type,status,auth_method,device,geo,activity,records_affected,bytes_out
+2026-12-03 08:40:12,alex.morgan,198.51.100.24,login,success,password+mfa,CORP-LAPTOP-07,"Chennai, IN",,0,0
+2026-12-03 08:42:03,alex.morgan,198.51.100.24,db_query,success,session,CORP-LAPTOP-07,"Chennai, IN",SELECT_PROFILE,12,2048
+2026-12-03 08:55:19,priya.shah,203.0.113.18,login,success,password+mfa,CORP-LAPTOP-12,"Bengaluru, IN",,0,0
+2026-12-03 09:01:44,priya.shah,203.0.113.18,db_query,success,session,CORP-LAPTOP-12,"Bengaluru, IN",SELECT_DASHBOARD,25,4096
+2026-12-03 09:14:02,alex.morgan,192.0.2.77,login,failure,password,UNKNOWN-DEVICE,Unknown,,0,0
+2026-12-03 09:14:18,alex.morgan,192.0.2.77,login,failure,password,UNKNOWN-DEVICE,Unknown,,0,0
+2026-12-03 09:14:31,alex.morgan,192.0.2.77,login,failure,password,UNKNOWN-DEVICE,Unknown,,0,0
+2026-12-03 09:15:06,alex.morgan,192.0.2.77,login,success,password,UNKNOWN-DEVICE,Unknown,,0,0
+2026-12-03 09:15:22,alex.morgan,192.0.2.77,session_start,success,session,UNKNOWN-DEVICE,Unknown,,0,0
+2026-12-03 09:17:10,alex.morgan,192.0.2.77,db_query,success,session,UNKNOWN-DEVICE,Unknown,SHOW_DATABASES,0,512
+2026-12-03 09:18:42,alex.morgan,192.0.2.77,db_query,success,session,UNKNOWN-DEVICE,Unknown,SHOW_TABLES,0,768
+2026-12-03 09:20:03,alex.morgan,192.0.2.77,db_query,success,session,UNKNOWN-DEVICE,Unknown,SELECT_CUSTOMER_RECORDS,8500,7340032
+2026-12-03 09:21:16,alex.morgan,192.0.2.77,db_query,success,session,UNKNOWN-DEVICE,Unknown,EXPORT_CUSTOMER_REPORT,8500,12582912
+2026-12-03 09:22:05,alex.morgan,192.0.2.77,data_transfer,success,session,UNKNOWN-DEVICE,Unknown,OUTBOUND_TRANSFER,8500,12582912
+2026-12-03 09:25:40,daniel.lee,198.51.100.90,login,success,password+mfa,CORP-LAPTOP-19,"Hyderabad, IN",,0,0
+2026-12-03 09:27:11,daniel.lee,198.51.100.90,db_query,success,session,CORP-LAPTOP-19,"Hyderabad, IN",SELECT_TICKET_QUEUE,45,8192
+2026-12-03 09:31:02,priya.shah,203.0.113.18,login,failure,password,CORP-LAPTOP-12,"Bengaluru, IN",,0,0
+2026-12-03 09:32:19,priya.shah,203.0.113.18,login,success,password+mfa,CORP-LAPTOP-12,"Bengaluru, IN",,0,0
+2026-12-03 09:35:54,priya.shah,203.0.113.18,db_query,success,session,CORP-LAPTOP-12,"Bengaluru, IN",UPDATE_CASE_STATUS,1,1024
+2026-12-03 09:40:07,alex.morgan,198.51.100.24,login,success,password+mfa,CORP-LAPTOP-07,"Chennai, IN",,0,0

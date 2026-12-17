@@ -1,0 +1,26 @@
+# Splunk SPL queries for the synthetic cloud identity dataset
+# Assumes the CSV has been indexed in Splunk under index=main.
+
+# 1. Verify imported events
+index=main | head 20
+
+# 2. Repeated failed logins (alex.morgan from 192.0.2.77 has 3)
+index=main event_type=login status=failure
+| stats count by user src_ip
+| where count >= 3
+| sort - count
+
+# 3. Successful password-only logins
+index=main event_type=login status=success auth_method=password
+| table timestamp user src_ip auth_method device geo status
+| sort 0 timestamp
+
+# 4. Database activity and data-transfer events
+index=main (event_type=db_query OR event_type=data_transfer)
+| table timestamp user src_ip event_type activity records_affected bytes_out device geo
+| sort 0 timestamp
+
+# 5. Timeline for alex.morgan
+index=main user="alex.morgan"
+| sort 0 timestamp
+| table timestamp user src_ip event_type status auth_method device geo activity records_affected bytes_out
